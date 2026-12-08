@@ -20,6 +20,3 @@ Node.js-приложение с Docker Compose, CI/CD и мониторинго�
 - **lint**: проверка кода ESLint при push/PR в main/develop.
 - **test**: запуск Jest с сервисным контейнером PostgreSQL 16.
 - **build-and-push**: сборка и публикация образа в GHCR только при push в main.
-
-## Автор
-Сaфия, [Твоя группа], 2026
